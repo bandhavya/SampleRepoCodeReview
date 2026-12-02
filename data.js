@@ -10,4 +10,5 @@ function prepareData() {
     }
 }
 prepareData();
-fetchDetails();
+const details = fetchDetails();
+console.log('here are the details of random people', details);
