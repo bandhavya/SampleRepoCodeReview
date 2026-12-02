@@ -1,4 +1,7 @@
+import { fetchDetails } from './login.js';
+
 const empData = [];
+
 
 function prepareData() {
     for (let i=0; i < 5; i++) {
@@ -7,3 +10,5 @@ function prepareData() {
     }
 }
 prepareData();
+const details = fetchDetails();
+console.log('here are the details of random people', details);
